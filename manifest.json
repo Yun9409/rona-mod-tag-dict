@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0",
+  "id": "rona-mod-tag-dict",
+  "name": "한국어 태그 사전",
+  "version": "1.0.0",
+  "tagline": "한글·영문 태그 초고속 검색 · 커스텀 태그",
+  "description": "한국어·영문 이미지 태그 사전 검색, 카테고리 탐색, 원탭 프롬프트 복사 및 커스텀 태그 관리 도구",
+  "icon": "wand",
+  "accent": "#14B8A6",
+  "category": "tools",
+  "installKind": "bundle_pack",
+  "entry": "index.html",
+  "mode": "slot-override",
+  "slot": "tag_dict",
+  "repo": "Yun9409/rona-mod-tag-dict",
+  "minBridgeVersion": "1.4.0",
+  "permissions": ["tags", "storage.shared", "ui"]
+}
